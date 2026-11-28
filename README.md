@@ -3,7 +3,7 @@
 
 ## Download
 
-Current release [Jammy's Gamesave Backup Tool v0.1.2 Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.3).
+Current release [Jammy's Gamesave Backup Tool v0.1.2 Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.2).
 
 A tool for backing up gamesaves 
 
