@@ -17,7 +17,7 @@ Default mode: Builds a signature from file size (Length) + last modified UTC tim
 SHA-256 mode: Builds a signature from file size (Length) + SHA-256 content hash. Size is still part of the string, and the hash checks actual byte contents.
 
 
-Why SHA-256 Is Useful:Some games, cloud syncers, or file tools overwrite a save file with the exact same byte length and preserve or reset LastWriteTimeUtc. Without SHA-256, Get-ItemSignature sees the same Length and Ticks and skips the backup.
+Why SHA-256 Is Useful: Some games, cloud syncers, or file tools overwrite a save file with the exact same byte length and preserve or reset LastWriteTimeUtc. Without SHA-256, Get-ItemSignature sees the same Length and Ticks and skips the backup.
 
 The calculated SHA-256 hashes are not saved to disk—they are held only in memory inside $script:lastStates while the script is running.
 
