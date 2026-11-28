@@ -5,6 +5,10 @@
 
 Current release: [Jammy's Gamesave Backup Tool v0.1.3 Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v01.3).
 
+
+May trigger some antivirus software such as "Malwarebytes"
+
+## INFO
 A tool for backing up gamesaves.
 
 
@@ -15,4 +19,7 @@ SHA-256 mode: Builds a signature from file size (Length) + SHA-256 content hash.
 
 Why SHA-256 Is Useful:Some games, cloud syncers, or file tools overwrite a save file with the exact same byte length and preserve or reset LastWriteTimeUtc. Without SHA-256, Get-ItemSignature sees the same Length and Ticks and skips the backup.
 
-May trigger some antivirus software such as "Malwarebytes"
+The calculated SHA-256 hashes are not saved to disk—they are held only in memory inside $script:lastStates while the script is running.
+
+## ⚠️ Disclaimer & Backup Warning
+This tool is provided "as is", without warranty of any kind, bugs can happen. The author is not responsible for lost, corrupted, or overwritten game saves.
