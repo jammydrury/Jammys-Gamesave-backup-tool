@@ -8,6 +8,8 @@ Current release: [Jammy's Gamesave Backup Tool Latest Release](https://github.co
 
 May trigger some antivirus software such as "Malwarebytes"
 
+May need to delete the .json when overwriting with a newer version
+
 ## INFO
 A tool for backing up gamesaves.
 
