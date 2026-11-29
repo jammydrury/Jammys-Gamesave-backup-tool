@@ -3,7 +3,7 @@
 
 ## Download
 
-Current release: [Jammy's Gamesave Backup Tool Latest Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.6).
+Current release: [Jammy's Gamesave Backup Tool Latest Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.7).
 
 
 May trigger some antivirus software such as "Malwarebytes"
