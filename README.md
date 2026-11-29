@@ -5,6 +5,8 @@
 
 Current release: [Jammy's Gamesave Backup Tool Latest Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.7).
 
+You only need the .exe to run
+
 
 May trigger some antivirus software such as "Malwarebytes"
 
