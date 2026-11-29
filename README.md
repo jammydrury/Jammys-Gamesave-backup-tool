@@ -1,5 +1,5 @@
 # Jammys-Gamesave-backup-tool
-![Preview](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/blob/main/preview%20v0%201%206.png)
+![Preview](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/blob/main/Preview%200%201%207.png)
 
 ## Download
 
