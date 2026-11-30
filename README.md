@@ -1,9 +1,9 @@
 # Jammys-Gamesave-backup-tool
-![Preview](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/blob/main/Preview%200%201%207.png)
+![Preview](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/blob/main/Preview%20v0%201%208.png)
 
 ## Download
 
-**Current release:** [Jammy's Gamesave Backup Tool Latest Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.7).
+**Current release:** [Jammy's Gamesave Backup Tool Latest Release](https://github.com/jammydrury/Jammys-Gamesave-backup-tool/releases/tag/v0.1.8).
 
 You only need the **.exe** to run.
 
